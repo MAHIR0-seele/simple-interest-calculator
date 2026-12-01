@@ -1,2 +1,6 @@
-# simple-interest-calculator
-<img width="2076" height="1238" alt="image" src="https://github.com/user-attachments/assets/f9b1342d-1aba-43be-8c37-e309fb1f8d63" />
+# Simple Interest Calculator
+
+A calculator that computes simple interest based on user input such as principal, rate of interest, and time period in years.
+
+## Formula
+Simple Interest = (Principal * Rate * Time) / 100
